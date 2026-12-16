@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+
+  <defs>
+    <linearGradient id="topFace" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#9BFFF0"/>
+      <stop offset="50%" stop-color="#19F0D8"/>
+      <stop offset="100%" stop-color="#0BB89E"/>
+    </linearGradient>
+    <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0FB99E"/>
+      <stop offset="100%" stop-color="#063B33"/>
+    </linearGradient>
+    <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6233D6"/>
+      <stop offset="100%" stop-color="#2A1466"/>
+    </linearGradient>
+    <linearGradient id="notch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF8FCC"/>
+      <stop offset="100%" stop-color="#FF3DA8"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <defs>
+    <radialGradient id="ground" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#19F0D8" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#8A5BFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8A5BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="256" cy="372" rx="170" ry="70" fill="url(#ground)"/>
+  <g filter="url(#glow)">
+    <polygon points="190.0,150.0 256.0,250.0 256.0,280.0 190.0,180.0" fill="url(#wallL)"/>
+<polygon points="256.0,250.0 322.0,150.0 322.0,180.0 256.0,280.0" fill="url(#wallR)"/>
+<polygon points="422.0,150.0 256.0,360.0 256.0,390.0 422.0,180.0" fill="url(#wallR)"/>
+<polygon points="256.0,360.0 90.0,150.0 90.0,180.0 256.0,390.0" fill="url(#wallL)"/>
+
+    <polygon points="90.0,150.0 190.0,150.0 256.0,250.0 322.0,150.0 422.0,150.0 256.0,360.0" fill="url(#topFace)"/>
+    <polyline points="190,150 256,250 322,150" fill="none" stroke="#FF3DA8" stroke-width="5" stroke-opacity="0.85" stroke-linejoin="round"/>
+    <polyline points="90,150 256,360 422,150" fill="none" stroke="#E8FFFB" stroke-width="2.5" stroke-opacity="0.55" stroke-linejoin="round"/>
+  </g>
+
+</svg>

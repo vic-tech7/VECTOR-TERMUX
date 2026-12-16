@@ -1,0 +1,52 @@
+================ VECTOR TERMUX — all-in-one bundle ================
+
+by CHAD FDEV / VECTOR TECH (Spain) — v1.0.0
+
+This single zip contains everything:
+
+  vector-termux/                      the full Android Studio project (Jetpack Compose + M3)
+    ├── README.md                     full build + runtime instructions
+    ├── app/src/main/...              30 Kotlin sources, 15 screens, 3D logo, live theme engine,
+    │                                 floating 3D pet, 30-tool cybersec arsenal
+    └── docs/                         3D logo + banner PNGs
+
+  vector-termux-ui-preview.html       open in a browser — the live interactive UI
+                                     (rebuilt terminal: 1 inline prompt + collapsible sidebar
+                                      + command dock + changeable bg, floating 3D pet,
+                                      cybersec arsenal, animated backgrounds, all screens)
+
+  VECTOR_TERMUX_build_guide.pdf      design + build write-up
+
+------------------------------------------------------------------
+HOW TO BUILD THE APK
+------------------------------------------------------------------
+1. Install Android Studio (Hedgehog+) — it brings the SDK + JDK 17.
+2. File ▸ Open ▸ pick the "vector-termux" folder. Let Gradle sync.
+3. Connect a device / start an emulator (API 24+).
+4. Run ▸ Run 'app'  →  app-debug.apk installs.
+
+   Or command line:
+     echo "sdk.dir=$HOME/Android/Sdk" > vector-termux/local.properties
+     cd vector-termux && ./gradlew assembleDebug
+     adb install -r app/build/outputs/apk/debug/app-debug.apk
+
+------------------------------------------------------------------
+THE REAL SHELL (not echo)
+------------------------------------------------------------------
+The terminal runs a REAL shell the moment you drop the Linux userland
+bootstrap in. With no payload it runs in "skeleton mode" (local echo)
+so the UI is fully usable for design work.
+
+To enable a real shell:
+  1. Build the bootstrap zip with your Linux cross-compile toolchain
+     (a zip whose root is usr/ with bin/login, bin/bash, lib/, ...).
+  2. Rename and drop into jniLibs:
+       app/src/main/jniLibs/arm64-v8a/libvector-bootstrap.so
+       app/src/main/jniLibs/armeabi-v7a/libvector-bootstrap.so
+       app/src/main/jniLibs/x86_64/libvector-bootstrap.so
+  3. Rebuild. VectorBootstrap extracts it on first launch; ShellExecutor
+     then spawns bin/login for real. Echo mode disappears automatically.
+
+See README.md → "The native runtime" for the full contract.
+
+------------------------------------------------------------------

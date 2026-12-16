@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme is a no-action-bar dark theme; Compose owns all actual styling. -->
+    <style name="Theme.VectorTermux" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_void</item>
+        <item name="android:navigationBarColor">@color/bg_void</item>
+        <item name="android:windowBackground">@color/bg_void</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

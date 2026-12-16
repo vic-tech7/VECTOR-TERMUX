@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VECTOR TERMUX</string>
+    <string name="app_tagline">by CHAD FDEV</string>
+    <string name="app_shell">VECTOR SHELL</string>
+
+    <!-- Navigation destinations -->
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_git">Git</string>
+    <string name="nav_scheduler">Scheduler</string>
+    <string name="nav_zip">Zip Viewer</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_about">About</string>
+
+    <!-- Branding -->
+    <string name="brand">VECTOR TECH</string>
+    <string name="brand_author">CHAD FDEV</string>
+    <string name="brand_bio">vic_hack_tech upgrading, always be ethical</string>
+    <string name="brand_location">Spain</string>
+    <string name="brand_connected">CONNECTED</string>
+    <string name="brand_connected_fs">Connected to the VECTOR filesystem</string>
+
+    <!-- Socials -->
+    <string name="social_github">github.com/vic-tech7</string>
+    <string name="social_website">vector-tech.netlify.app</string>
+    <string name="social_email">vectordevtech@gmail.com</string>
+    <string name="social_whatsapp">whatsapp.com/channel/0029VbCrIl484Om8f9fCr73A</string>
+    <string name="social_instagram">instagram.com/official_vectortech</string>
+    <string name="social_tiktok">tiktok.com/@official_vectortech</string>
+    <string name="social_linkedin">linkedin.com/in/victor-dibie-dev-tech</string>
+
+    <!-- Console -->
+    <string name="console_hint">vector@shell ~ $</string>
+    <string name="console_ready">vector@shell ~ $</string>
+
+    <!-- Settings sections -->
+    <string name="settings_modes">MODES</string>
+    <string name="settings_workspaces">WORKSPACES</string>
+    <string name="settings_terminal">TERMINAL</string>
+    <string name="settings_command_dock">COMMAND DOCK</string>
+    <string name="settings_automation">AUTOMATION</string>
+    <string name="settings_assistant">VECTOR ASSISTANT</string>
+    <string name="settings_appearance">APPEARANCE</string>
+    <string name="settings_look_feel">LOOK &amp; FEEL</string>
+    <string name="settings_music">BACKGROUND MUSIC</string>
+    <string name="settings_scrollback">TERMINAL SCROLLBACK</string>
+    <string name="settings_updates">UPDATES</string>
+</resources>

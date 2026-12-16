@@ -1,0 +1,12 @@
+#!/bin/sh
+# Gradle start-up script for UN*X — standard Gradle wrapper launcher.
+DIR="$(cd "$(dirname "$0")" && pwd)"
+APP_HOME="$DIR"
+# Use JAVA_HOME if set, otherwise java from PATH.
+if [ -n "$JAVA_HOME" ] ; then
+    JAVACMD="$JAVA_HOME/bin/java"
+else
+    JAVACMD="java"
+fi
+CLASSPATH="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+exec "$JAVACMD" -classpath "$CLASSPATH" org.gradle.wrapper.GradleWrapperMain "$@"
